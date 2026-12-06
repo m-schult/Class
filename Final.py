@@ -76,8 +76,8 @@ def agent(messages):
 
 tool_called = True
 messages = [
-    {"role": "user", 
-     "content": " id, assess whether Alexa is eligible for pca help per week and create a chart showing how many hours she is predicted to receive"}
+    {"role": "user",
+     "content": " id, iterate over all 10 files in the folder People in this directory, read the file, and use the Time-for-Tasks Guidelines for the MassHealth PCA Program.txt located in this directory to create a profile for every person showing how many minutes each person is predicted to receive per week, the types of services and the minimum and maximum number of minutes they could receive for each service as well as the maximum and minimum total minutes per file, putting each task on a new line. The profiles formatted with the name of the file and beneath it a list of services and their allocated time range in the same line and should be in a new file called results.txt. Make sure to create a profile for each person in the People folder and put all of the profiles in the results.txt file. The results.txt file should be created in the same directory as this script."}
 ]
 
 while tool_called:

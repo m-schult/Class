@@ -1,0 +1,14 @@
+These are calculated using the same reference document the agent uses 
+but identify a specific amount of time rather than a range. The 
+program is working properly if these values are within the range 
+created by the agent.
+Maya - 2000 min/week
+Thomas - 885 min/week
+Sarah - 1290 min/week
+Alexa - 1350 min/week
+Clara - 1410 min/week
+Devon - 1095 min/week 
+David - 1510 min/week
+Gemma - 2560 min/week
+Arthur - 1020 min/week
+Leo - 1575 min/week

@@ -1,0 +1,118 @@
+Maya.txt
+Dressing: 49-210 min
+Transfers: 42-140 min
+Passive ROM: 70-210 min
+Showering: 105-420 min
+Toileting: 6-25 min
+Medication Management: 20-23 min
+Meal Prep & Cleanup: 700-700 min
+Laundry: 30-120 min
+Housekeeping: 30-90 min
+Grocery Shopping: 15-90 min
+PCA Accompaniment: 5-15 min
+Total Minutes: 1052-2023 min
+
+Devon.txt
+Grooming: 70-175 min
+Dressing: 49-210 min
+Medication Management: 20-62 min
+Meal Prep & Cleanup: 700-700 min
+Laundry: 15-60 min
+Housekeeping: 30-90 min
+Grocery Shopping: 15-90 min
+PCA Accompaniment: 5-15 min
+Total Minutes: 904-1402 min
+
+Clara.txt
+Feeding (PEG): 105-210 min
+Showering: 105-420 min
+Dressing: 49-210 min
+Transfers: 42-140 min
+Meal Prep & Cleanup: 700-700 min
+Laundry: 30-120 min
+Housekeeping: 30-90 min
+Grocery Shopping: 15-90 min
+PCA Accompaniment: 5-15 min
+Total Minutes: 1381-2325 min
+
+Alexa.txt
+Ambulation Transfers: 42-140 min
+Meal Prep & Cleanup: 700-700 min
+Housekeeping: 30-90 min
+Medication Refills: 10-10 min
+Total Minutes: 782-940 min
+
+Sarah.txt
+Mobility Transfers: 84-280 min
+Passive ROM: 70-210 min
+Showering: 105-420 min
+Lower-Body Dressing: 49-210 min
+Toileting Trans. (3/day): 63-210 min
+Meal Prep & Cleanup: 700-700 min
+Laundry: 30-120 min
+Housekeeping: 30-90 min
+Grocery Shopping: 15-90 min
+PCA Accompaniment: 5-15 min
+Total Minutes: 1151-2945 min
+
+David.txt
+Toileting Transfers: 42-140 min
+Showering: 105-420 min
+Dressing: 49-210 min
+Medication Management: 20-62 min
+Meal Prep & Cleanup: 700-700 min
+Laundry: 30-120 min
+Housekeeping: 30-90 min
+Grocery Shopping: 15-90 min
+PCA Accompaniment: 5-15 min
+Total Minutes: 1036-2377 min
+
+Gemma.txt
+Transfers: 126-420 min
+Passive ROM: 140-420 min
+Showering: 105-420 min
+Grooming: 70-175 min
+Dressing: 49-210 min
+Toileting Transfers (5/day): 210-875 min
+Medication Management: 20-62 min
+Meal Prep & Cleanup: 700-700 min
+Laundry: 30-120 min
+Housekeeping: 30-90 min
+Grocery Shopping: 15-90 min
+PCA Accompaniment: 5-15 min
+Total Minutes: 1780-3817 min
+
+Arthur.txt
+Medication Management: 20-62 min
+Grooming: 70-175 min
+Meal Prep & Cleanup: 700-700 min
+Laundry: 30-120 min
+Housekeeping: 30-90 min
+Grocery Shopping: 15-90 min
+PCA Accompaniment: 5-15 min
+Total Minutes: 910-1332 min
+
+Thomas.txt
+Showering: 105-420 min
+Dressing: 49-210 min
+Grooming: 70-175 min
+Medication Management: 20-62 min
+Meal Prep & Cleanup: 700-700 min
+Laundry: 30-120 min
+Housekeeping: 30-90 min
+Grocery Shopping: 15-90 min
+PCA Accompaniment: 5-15 min
+Total Minutes: 1124-2492 min
+
+Leo.txt
+Transfers: 105-350 min
+Grooming: 70-175 min
+Dressing: 49-210 min
+Medication Management: 20-62 min
+Meal Prep & Cleanup: 700-700 min
+Laundry: 30-120 min
+Housekeeping: 30-90 min
+Grocery Shopping: 15-90 min
+Transportation/ PCO: 5-15 min
+Total Minutes: 1214-2572 min
+
